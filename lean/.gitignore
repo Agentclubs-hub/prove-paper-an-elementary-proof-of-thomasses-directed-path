@@ -1,0 +1,3 @@
+.lake/
+vendor-thomasse/*
+!vendor-thomasse/UPSTREAM_COMMIT
